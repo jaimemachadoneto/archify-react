@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   test:
-    uses: jaimemachadoneto/devbase-stacks/.github/workflows/project-ci.yaml@v0.3.0
+    uses: jaimemachadoneto/devbase-stacks/.github/workflows/project-ci.yaml@v0.4.0
 
   # The browser tests need a real Chromium and the dev server, so they run
   # outside the devenv shell, with the browsers that Playwright installs.
